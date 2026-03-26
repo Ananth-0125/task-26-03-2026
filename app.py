@@ -4,7 +4,7 @@ from llm import GeminiLLM
 import streamlit as st
 
 st.set_page_config(page_title="Ananth", layout="wide")
-st.title("Document-Based Q&A with Gemini LLM")
+st.title("chat with llm")
 
 if "GOOGLE_API_KEY" not in st.secrets:
     st.error("API key not found. Add GOOGLE_API_KEY in Streamlit Secrets.")
