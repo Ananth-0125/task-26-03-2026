@@ -1,0 +1,13 @@
+AI stands for Artificial Intelligence.
+
+Machine Learning is a part of AI that allows systems to learn from data.
+
+There are three types of Machine Learning:
+
+* Supervised Learning
+* Unsupervised Learning
+* Reinforcement Learning
+
+NLP stands for Natural Language Processing.
+
+AI is used in chatbots, healthcare, and self-driving cars.
